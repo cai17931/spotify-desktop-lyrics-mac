@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "Spotify Lyrics";
+"NSAppleEventsUsageDescription" = "Read the current Spotify song and position to sync lyrics, and control playback from the floating window.";
