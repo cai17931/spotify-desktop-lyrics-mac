@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "Spotify 桌面歌词";
+"NSAppleEventsUsageDescription" = "读取 Spotify 当前歌曲和播放进度来同步桌面歌词，并响应你在歌词窗口点击的播放、暂停和切歌按钮。";
